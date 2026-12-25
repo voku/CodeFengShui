@@ -1,5 +1,6 @@
 import React from 'react';
-import { ExternalLink, Github } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
+import { Github } from './BrandIcons';
 
 const Footer: React.FC = () => {
   return (
