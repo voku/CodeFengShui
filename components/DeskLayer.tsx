@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion, AnimatePresence, type TargetAndTransition, type Variants } from 'framer-motion';
 import { DESK_ITEMS } from '../constants';
 import { DeskItemConfig } from '../types';
 import { LayoutGrid, Check, Eye, EyeOff } from 'lucide-react';
@@ -269,9 +269,9 @@ const DeskLayer: React.FC<DeskLayerProps> = ({ type, onItemHover, onItemClick, i
             {filteredItems.map((item, index) => {
               const Icon = item.icon;
               
-              let itemVariants;
+              let itemVariants: Variants;
               let itemStyle: React.CSSProperties;
-              let hoverProps;
+              let hoverProps: TargetAndTransition;
 
               if (isClean) {
                 itemStyle = {
